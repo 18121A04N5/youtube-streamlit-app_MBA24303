@@ -1,0 +1,7 @@
+streamlit
+youtube-comment-downloader
+nltk
+pandas
+matplotlib
+wordcloud
+scikit-learn
